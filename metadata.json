@@ -1,0 +1,6 @@
+{
+  "name": "Farmer's Online Market",
+  "description": "An online e-commerce marketplace connecting rural farmers with buyers, featuring farmer uploads, a buyer marketplace, and a real-time admin sales and inventory tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
